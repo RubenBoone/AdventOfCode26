@@ -1,7 +1,7 @@
 from fileReader import FileReader
 
 def part1() -> None:
-    data = FileReader("data/d1.txt").read()
+    data = FileReader("../data/d1.txt").read()
     ids = count_ids(data)
 
     sorted_ids = sort_counted_ids(ids, True)
@@ -11,7 +11,7 @@ def part1() -> None:
 
 
 def part2() -> None:
-    data = FileReader("data/d1.txt").read()
+    data = FileReader("../data/d1.txt").read()
     ids = count_ids(data)
 
     sorted_ids = sort_counted_ids(ids, False)
